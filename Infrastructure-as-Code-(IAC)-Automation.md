@@ -43,6 +43,7 @@ Create Ansible playbooks to define the desired state of these infrastructure com
         name: "{{ item.public_ip }}"
         groups: launched
       with_items: "{{ ec2.instances }}"
+---
 Step 3: Use Git for Version Control
 Create a Git repository to store your playbooks. Initialize a Git repository in your project folder and commit your code regularly. This enables version control and collaboration.
 
