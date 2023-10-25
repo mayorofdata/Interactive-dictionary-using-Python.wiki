@@ -20,22 +20,22 @@ Decide on the cloud infrastructure components to automate, such as EC2 instances
 Step 2: Develop Ansible Playbooks
 Create Ansible playbooks to define the desired state of these infrastructure components. Below is an example of an Ansible playbook for launching an EC2 instance:
 
- name: Launch EC2 Instance
-  hosts: localhost
-  connection: local
-  gather_facts: False
-  tasks:
-    - name: Create EC2 Instance
-      ec2:
-        key_name: my-key-pair
-        instance_type: t2.micro
-        image: ami-0c55b159cbfafe1f0
-        region: us-west-2
-        count: 1
-        vpc_subnet_id: subnet-0123456789abcdef0
-        group: my-security-group
-        wait: yes
-      register: ec2
+` name: Launch EC2 Instance`
+  `hosts: localhost`
+  `connection: local`
+  `gather_facts: False`
+  `tasks:`
+    `- name: Create EC2 Instance`
+      `ec2:`
+        `key_name: my-key-pair`
+        `instance_type: t2.micro`
+        `image: ami-0c55b159cbfafe1f0`
+        `region: us-west-2`
+        `count: 1`
+        `vpc_subnet_id: subnet-0123456789abcdef0`
+        `group: my-security-group`
+        `wait: yes`
+      `register: ec2`
 
     - name: Add instance to host group
       add_host:
