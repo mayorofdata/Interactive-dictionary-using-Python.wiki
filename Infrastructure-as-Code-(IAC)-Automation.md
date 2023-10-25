@@ -21,7 +21,7 @@ Step 2: Develop Ansible Playbooks
 Create Ansible playbooks to define the desired state of these infrastructure components. Below is an example of an Ansible playbook for launching an EC2 instance:
 
 ---
-- name: Launch EC2 Instance
+ name: Launch EC2 Instance
   hosts: localhost
   connection: local
   gather_facts: False
@@ -44,7 +44,7 @@ Create Ansible playbooks to define the desired state of these infrastructure com
         groups: launched
       with_items: "{{ ec2.instances }}"
 ---
--
+
 Step 3: Use Git for Version Control
 Create a Git repository to store your playbooks. Initialize a Git repository in your project folder and commit your code regularly. This enables version control and collaboration.
 
